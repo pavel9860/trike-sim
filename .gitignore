@@ -1,0 +1,8 @@
+toolchain/
+logs/
+trike/.gradle/
+trike/build/
+trike/app/build/
+trike/local.properties
+*.apk
+node_modules/
