@@ -1,0 +1,6 @@
+build*/
+platform/android/.gradle/
+platform/android/app/build/
+platform/android/app/.cxx/
+platform/android/build/
+platform/android/local.properties

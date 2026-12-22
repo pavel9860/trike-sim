@@ -13,3 +13,18 @@
 | Trike | hidden LE/cross tubes, 1.5 m bar from bar ends to hang point, wires to bar ends, spats with winglets, wing swings on hang point | no photo comparison possible here |
 | Panel | rounded dash, 6 gauges + compass bubble, IGN A/B + START switches (tap in cockpit) | gauge faces are generic |
 | Sound | engine idle/start/rough, wind ∝ V, wire whistle, tyres | synthesized, not sampled |
+
+## Native version (`native/`)
+What the weak points above became. "Phone" = still to be confirmed on the Moto G23.
+
+| Element | Native version | Still weak |
+|---|---|---|
+| Controls | gyro-based game rotation vector relative to a neutral pose, 1€ filter, no magnetometer | phone |
+| Wind | ridge lift, lee sink and rotor turbulence, building and tree wakes, Dryden turbulence, Allen thermals | no wind-shear layers or fronts |
+| Clouds | volumetric cumulus on the simulated thermals, cloud shadows, cirrus | flat grey inside, slightly soft in fast turns |
+| Trees | meshes near, impostors to 4.5 km (about 1.1 million) | leaf sprays look coarse very close up |
+| Terrain | 20 km map, eroded mountains, rivers, lakes, draped roads and bridges | field shapes follow a 20 m grid |
+| Airfield | fences, runway lights, markers, tower, clubhouse, parked trikes and aircraft, windsocks | lights do not illuminate the ground |
+| Panel | 9 instruments with lag and glass, compass, slip ball, ignition and start switches | small lettering at 720p |
+| Sound | synthesised engine, propeller, wind, wires, tyres, stall buffet | phone; not sampled |
+| Flight model | wing and carriage as two bodies, tuned to the Quik GT450 handbook | parameters marked [low] are estimates |
